@@ -12,4 +12,4 @@ export PATH="$PWD/istio-1.23.0/bin:$PATH"
 istioctl install --set profile=minimal -y
 kubectl apply -f istio-1.23.0/samples/addons/prometheus.yaml
 kubectl -n istio-system get pods
-echo "OK step 1: k3s, Istio, Prometheus. Next: ./scripts/2-build.sh"
+echo "OK step 1: k3s, Istio, Prometheus."
